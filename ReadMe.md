@@ -18,27 +18,8 @@ Customers are more empowered than ever because they have access to a wealth of i
 To set up and run this project, follow these steps:
 
 1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/your-username/British_Airways_data_science.git
-    cd British_Airways_data_science
-    ```
-
 2.  **Create a virtual environment:**
-    It's recommended to use a virtual environment to manage project dependencies.
-    ```bash
-    python -m venv venv
-    ```
-
 3.  **Activate the virtual environment:**
-    -   On Windows:
-        ```bash
-        .\venv\Scripts\activate
-        ```
-    -   On macOS/Linux:
-        ```bash
-        source venv/bin/activate
-        ```
-
 4.  **Install dependencies:**
     Install the required Python packages using `pip`:
     ```bash
