@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+wordcloud
+nltk
+scikit-learn
+textblob
+beautifulsoup4
+requests
+yellowbrick
